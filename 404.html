@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Smith and Shin CPAs, LLC</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 50: '#f0f4f8', 100: '#d9e2ec', 200: '#bcccdc', 300: '#9fb3c8', 400: '#829ab1', 500: '#627d98', 600: '#486581', 700: '#334e68', 800: '#243b53', 900: '#102a43' },
+                        gold: { 400: '#d4a855', 500: '#c9952c', 600: '#b8860b' },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-white text-gray-700 font-sans antialiased">
+
+    <!-- Nav -->
+    <nav class="bg-navy-900 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="/" class="flex items-center gap-3 shrink-0">
+                    <div class="w-9 h-9 bg-gold-500 rounded-sm flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">S&S</span>
+                    </div>
+                    <span class="text-white font-display text-lg md:text-xl font-semibold tracking-tight">Smith &amp; Shin</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="/" class="text-navy-200 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors">Home</a>
+                    <a href="/services" class="text-navy-200 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors">Services</a>
+                    <a href="/tax_tips" class="text-navy-200 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors">Tax Tips</a>
+                    <a href="/#contact" class="bg-gold-500 hover:bg-gold-600 text-white text-sm font-semibold px-5 py-2.5 rounded transition-colors">Contact Us</a>
+                </div>
+                <button id="menu-btn" class="md:hidden text-white p-2" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-t border-navy-700">
+            <div class="px-4 py-3 space-y-2">
+                <a href="/" class="block text-navy-200 hover:text-white font-medium py-2 px-3 rounded hover:bg-navy-700 transition-colors">Home</a>
+                <a href="/services" class="block text-navy-200 hover:text-white font-medium py-2 px-3 rounded hover:bg-navy-700 transition-colors">Services</a>
+                <a href="/tax_tips" class="block text-navy-200 hover:text-white font-medium py-2 px-3 rounded hover:bg-navy-700 transition-colors">Tax Tips</a>
+                <a href="/#contact" class="block bg-gold-500 hover:bg-gold-600 text-white font-semibold py-2.5 px-3 rounded text-center transition-colors mt-2">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 py-24 md:py-36 text-center">
+        <p class="text-gold-600 font-medium tracking-widest uppercase text-sm mb-4">Page not found</p>
+        <h1 class="font-display text-4xl md:text-5xl text-navy-900 font-bold leading-tight mb-6">We couldn&rsquo;t find that page</h1>
+        <p class="text-lg mb-8">The link may be out of date, or the address may have a typo.</p>
+        <a href="/" class="inline-block bg-gold-500 hover:bg-gold-600 text-white font-semibold px-8 py-3.5 rounded transition-colors">Go to the homepage</a>
+    </main>
+
+    <footer class="bg-navy-900 text-navy-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 bg-gold-500 rounded-sm flex items-center justify-center">
+                            <span class="text-white font-bold text-xs">S&S</span>
+                        </div>
+                        <span class="text-white font-display text-lg font-semibold">Smith &amp; Shin</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">Certified Public Accountants serving the Upstate South Carolina community since 2010.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="/services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="/tax_tips" class="hover:text-white transition-colors">Tax Tips</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Location</h4>
+                    <p class="text-sm leading-relaxed">4501 Old Spartanburg Road<br>Taylors, SC 29687</p>
+                </div>
+            </div>
+            <div class="border-t border-navy-800 mt-10 pt-8 text-center text-sm">
+                <p>&copy; 2010&ndash;2026 Smith and Shin, CPAs, LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
